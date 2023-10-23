@@ -6,7 +6,7 @@ Commands are used by the user to communicate with the program in a way that the 
 In order to input a command, the program has to be accepting user input. 
 This will look something like this:
 ```
-Hello welcome to the HTGA!
+Welcome to the HTGA!
 Type 'help' for a list of commands
 ▓
 ```
@@ -19,26 +19,14 @@ Num of Options: `0`
 Description:
 This command will give you a complete list of all commands usable with the program. Every usable command will be displayed here unless it is a dev command or similar.
 
-### Hello
-Usage: `hello`
-Num of Options: `8`
+### Credits
+Usage: `credits`
+Num of Options: `0`
 Description:
-The **hello** command is used to communicate with the program in a way understandable to any English speaking human. 
+The **credits** command will list all of the people who are currently working on the program (right now its only me) 
 
 ### Exit
-Usage: `exit`
+Usage: `exit` or `quit`
 Num of Options: `0`
 Description:
 This command is used to **exit** the program. I decided to have a little bit of fun with it because, well, it's my program.
-
-### Random
-Usage: `random`
-Num of Options: `3`
-Description:
-The **random** command generates a random *insert option here* and displays the result to the console. This is useful when you are indecisive of something.
-
-### Schedule
-Usage: `schedule`
-Num of Options: `0`
-Description:
-The **schedule** command is used to view the time schedule of HighTide. This command can be used to see exactly what HighTide wants to do for the week.
