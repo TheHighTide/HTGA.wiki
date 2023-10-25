@@ -1,4 +1,3 @@
-# Commands
 ## What are commands?
 Commands are used by the user to communicate with the program in a way that the program and the user understands. Commands can be used to select options and start sections of the app. Whenever the program gives you an opportunity to type, that would be the program asking you to enter a command. 
 
