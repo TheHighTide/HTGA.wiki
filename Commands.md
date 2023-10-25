@@ -14,31 +14,31 @@ Once you see that square you know that the program is accepting user input. Ther
 
 ## Command List
 ### Help
-Usage: `help`
-Num of Options: `0`
-Description:
-This command will give you a complete list of all commands usable with the program. Every usable command will be displayed here unless it is a dev command or similar.
-
+Usage: `help`  
+Num of Options: `0`  
+Description:  
+This command will give you a complete list of all commands usable with the program. Every usable command will be displayed here unless it is a dev command or similar.  
+  
 ### Credits
-Usage: `credits`
-Num of Options: `0`
-Description:
-The **credits** command will list all of the people who are currently working on the program (right now its only me) 
-
+Usage: `credits`  
+Num of Options: `0`  
+Description:  
+The **credits** command will list all of the people who are currently working on the program (right now its only me)  
+  
 ### Exit
-Usage: `exit` or `quit`
-Num of Options: `0`
-Description:
+Usage: `exit` or `quit`  
+Num of Options: `0`  
+Description:  
 This command is used to **exit** the program. I decided to have a little bit of fun with it because, well, it's my program.
 
 ### Javascript Playground
-Usage: `jsplayground`
-Num of Options: `0`
-Description:
+Usage: `jsplayground`  
+Num of Options: `0`  
+Description:  
 **Javascript Playground** is a command that can be used to access the javascript playground site on the [hightide coolpage](https://hightide.coolpage.biz/home.html). This is a thing that is only available on Windows computers and Android phones at the moment but will soon be made available on linux machines (ubuntu, debian, mac, etc.)
-
+  
 ### OS Name
-Usage: `osname`
-Num of Options: `0`
-Description:
+Usage: `osname`  
+Num of Options: `0`  
+Description:  
 This command is a very simple command that will get the name of the operating system you currently are using and output it in the console. Not very useful but cool to see that I can make things in c++
