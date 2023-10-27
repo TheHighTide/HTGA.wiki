@@ -41,3 +41,9 @@ Usage: `osname`
 Num of Options: `0`  
 Description:  
 This command is a very simple command that will get the name of the operating system you currently are using and output it in the console. Not very useful but cool to see that I can make things in c++
+
+### Window
+Usage: `window`  
+Num of Options: `0`  
+Description:  
+This command is a command that is **only** available for use on **Windows** computers. This is because Windows has built in features for opening message box windows. I am currently trying to learn about doing it in Linux but it will take a while more. This command really only does one thing. That on thing is open a window with a message in it. Pretty simple but good for me learning about *c++* and *VBScript*.
