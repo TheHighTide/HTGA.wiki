@@ -47,3 +47,9 @@ Usage: `window`
 Num of Options: `0`  
 Description:  
 This command is a command that is **only** available for use on **Windows** computers. This is because Windows has built in features for opening message box windows. I am currently trying to learn about doing it in Linux but it will take a while more. This command really only does one thing. That on thing is open a window with a message in it. Pretty simple but good for me learning about *c++* and *VBScript*.
+
+### Pattern
+Usage: `pattern <Pattern ID (Number)>`  
+Num of Options: `1`  
+Description:  
+This command does nothing else but display a pattern in the console. You can specify the pattern that gets displayed with the _1_ attribute the command requires. 
