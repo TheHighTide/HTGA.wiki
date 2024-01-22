@@ -5,11 +5,10 @@ Commands are used by the user to communicate with the program in a way that the 
 In order to input a command, the program has to be accepting user input. 
 This will look something like this:
 ```
-Welcome to the HTGA!
-Type 'help' for a list of commands
-▓
+Welcome back <username>!
+HTGA: 
 ```
-Once you see that square you know that the program is accepting user input. There what you would type is `help` and it would display a complete list of commands you are able to use with the program. You can enter anything here but if it is not a valid option or invalid the program will let you know in an understanding way...
+Once you see that text (HTGA: ) you know that the program is accepting user input. There what you would type is `help` and it would display a complete list of commands you are able to use with the program. You can enter anything here but if it is not a valid option or invalid the program will let you know in an understanding way...
 
 ## Command List
 ### Help
@@ -18,38 +17,58 @@ Num of Options: `0`
 Description:  
 This command will give you a complete list of all commands usable with the program. Every usable command will be displayed here unless it is a dev command or similar.  
   
-### Credits
-Usage: `credits`  
+### Version
+Usage: `version`  
 Num of Options: `0`  
 Description:  
-The **credits** command will list all of the people who are currently working on the program (right now its only me)  
+The **version** command will give you information on the current program and language version  
   
 ### Exit
 Usage: `exit` or `quit`  
 Num of Options: `0`  
 Description:  
 This command is used to **exit** the program. I decided to have a little bit of fun with it because, well, it's my program.
-
-### Javascript Playground
-Usage: `jsplayground`  
-Num of Options: `0`  
-Description:  
-**Javascript Playground** is a command that can be used to access the javascript playground site on the [hightide coolpage](https://hightide.coolpage.biz/home.html). This is a thing that is only available on Windows computers and Android phones at the moment but will soon be made available on linux machines (ubuntu, debian, mac, etc.)
   
-### OS Name
-Usage: `osname`  
+### OS Info
+Usage: `osinfo`  
 Num of Options: `0`  
 Description:  
-This command is a very simple command that will get the name of the operating system you currently are using and output it in the console. Not very useful but cool to see that I can make things in c++
+This command is a very simple command that will run a batch command. The batch command will display a bunch of os info for you to see. This is useful for windows development and learning how to use the command prompt.  
 
-### Window
-Usage: `window`  
+### Coolpage
+Usage: `coolpage`  
 Num of Options: `0`  
 Description:  
-This command is a command that is **only** available for use on **Windows** computers. This is because Windows has built in features for opening message box windows. I am currently trying to learn about doing it in Linux but it will take a while more. This command really only does one thing. That on thing is open a window with a message in it. Pretty simple but good for me learning about *c++* and *VBScript*.
+This command is a command that will open a new browser window with the website [HighTide Coolpage](https://hightide.coolpage.biz/home.html) loaded to make finding the site easier
 
-### Pattern
-Usage: `pattern <Pattern ID (Number)>`  
+### Rainbow
+Usage: `rainbow`  
+Num of Options: `0`  
+Description:  
+This command does nothing else but display a rainbow. The cool thing about the command is that the rainbow is actually colored with as many colors as possible with the color palette of the command prompt. 
+
+### Dice
+Usage: `dice`  
+Num of Options: `0`  
+Description:  
+The **dice** command will roll a **6 sided die** and display the number in the console. If the number it rolls is 6 it will display `6 (the highest possible number)` as the answer and display `1 (the lowest possible number)` if the answer is 1.  
+
+### Geometry Dash Main Levels
+Usage: `gdmainlvl`  
+Subroutine Usage: `<level_number>`  
 Num of Options: `1`  
 Description:  
-This command does nothing else but display a pattern in the console. You can specify the pattern that gets displayed with the _1_ attribute the command requires. 
+This command will display information about and one of the **main RobTop** levels in **Geometry Dash**. The info that this command will display is matching **TheHighTide**'s statistics in-game.  
+
+### Clear Screen
+Usage: `clearscreen`  
+Num of Options: `0`  
+Description:  
+This command will clear the terminal window. This command is really useful if the terminal screen becomes cluttered after a long time of use with the app.  
+
+### Note
+Usage: `note`  
+Subroutine Usage: `save or view`  
+Num of Options: `2`  
+Description:  
+The **notes** system in the HTGA will allow you to save 1 note to the app and come back to it later on if you want. This feature by itself doesn't have many uses but it can be fun to save and view notes via the windows terminal.  
