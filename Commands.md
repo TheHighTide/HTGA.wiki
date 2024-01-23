@@ -72,3 +72,9 @@ Subroutine Usage: `save or view`
 Num of Options: `2`  
 Description:  
 The **notes** system in the HTGA will allow you to save 1 note to the app and come back to it later on if you want. This feature by itself doesn't have many uses but it can be fun to save and view notes via the windows terminal.  
+
+### Logo
+Usage: `logo`  
+Num of Options: `0`  
+Description:  
+This command will display a **multicolored** logo in the application's console. This logo consists of an H and a T to make up a logo **HT** that stands for **HighTide**.  
