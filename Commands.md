@@ -78,3 +78,17 @@ Usage: `logo`
 Num of Options: `0`  
 Description:  
 This command will display a **multicolored** logo in the application's console. This logo consists of an H and a T to make up a logo **HT** that stands for **HighTide**.  
+
+### Letter Mess
+Usage: `lettermess`  
+Sub-Routine Usage: `number of letters`  
+Num of Options: `1`  
+Description:  
+This command will generate a random letter **a**-**z** and print it to the console. Like every other generator in this program, you are able to customize it quite a bit to fit what you need done.  
+
+### Reset
+Usage: `reset`  
+Sub-Routine Usage: `reset confirm`  
+Num of Options: `1`  
+Description:  
+This command is used to reset the HTGA to default settings by removing every file and every log created by the app. In simpler terms, it reverts the program back to as it would be if you would just extract it from the original zip file.  
