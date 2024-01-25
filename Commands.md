@@ -86,6 +86,12 @@ Num of Options: `1`
 Description:  
 This command will generate a random letter **a**-**z** and print it to the console. Like every other generator in this program, you are able to customize it quite a bit to fit what you need done.  
 
+### Geometry Dash Profiles
+Usage: `gdprofile`  
+Num of Options: `0`  
+Description:  
+This command will download the _statistics_ from a **Geometry Dash User's** profile and display it in the console in a readable manner. **This command does require an active internet connection!**  
+
 ### Reset
 Usage: `reset`  
 Sub-Routine Usage: `reset confirm`  
